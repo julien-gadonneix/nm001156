@@ -1,0 +1,63 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Kabbara, Aya": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.30084",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001156",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001156",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "EEG data for P300 speller",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "904 MB (79 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "description": "Raw EEG recordings from 10 participants performing a P300 speller paradigm with Arabic characters and words. Each participant completed four 10-minute sessions: separated characters, a second set of separated characters, short words, and one long word. Data were recorded with 19 channels at 500 Hz at Mazloum hospital in Tripoli, Lebanon, and converted to BIDS from the original Zenodo release.",
+  "methods_description": "EEG was recorded from 19 channels at 500 Hz during a P300 speller task. Each 10-minute session comprised 14 runs (one character or word per run), with a 3 s pause and blank matrix between runs. Recordings were made at Mazloum hospital, Tripoli, Lebanon. The original EEGLAB files were converted to BrainVision format for this BIDS version.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "P300"
+    },
+    {
+      "term": "P300 speller"
+    },
+    {
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "event-related potentials"
+    }
+  ],
+  "source_hash": "bbfc9a85e3bc25be9df66509875438cd4889334e8d6a659c5b92fda0d4a6806d"
+}
