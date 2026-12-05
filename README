@@ -1,0 +1,39 @@
+# EEG data for P300 speller
+
+## What this dataset is
+
+BIDS (raw) EEG dataset: EEG data for P300 speller. This deposit contains 10 participant(s); 4 session label(s); 39 EEG recording(s); task(s): p300speller. Source record: https://zenodo.org/records/30084.
+These EEG signals were recorded during a P300 speller paradigm. Number of subjects: 10 Number of channels: 19 Number of sessions/subject:4 ------------------------------------------------------------------------------------------------------------------ Each session has duration of 10 minutes, and is consisted of 14 runs (14 characters). After each run, there was a pause of 3s, and during this time the matrix was blank. • The first session consisted of a series of separated characters, ordered in the following sequence: ض – س – ق – ل – ع – ن – ح – م – أ – ت – و – ر – ب – ه) ) • The second session also consisted of a series of separated characters, ordered in the following sequence: ذ – خ – ص – ي – د – ث – ف – غ – ج – ظ – ك – ش – ز – ط ) ) • The third session consisted of short words: طب - قف - عن - يد - كتب – لغة ) ) • The fourth session consisted of one long word: فأستسقيناكموها ) ) ------------------------------------------------------------------------------------------------------------------- EEG signals were performed at MAZLOUM hospital, Tripoli, Lebanon.
+
+This BIDS dataset contains 39 recordings (39 EEGLAB) from 10 subject labels, 6.9 h of data in total (measured from the file headers).
+
+
+## Citation and contact
+
+Kabbara, Aya. "EEG data for P300 speller". https://zenodo.org/records/30084. This deposit is a signal-identical BIDS conversion of that release.
+
+## Source
+Upstream record: EEG data for P300 speller, https://doi.org/10.5281/zenodo.30084 (CC0-1.0), retrieved 2026-12-05.
+Participant count: the upstream record's description states no participant count (its other files or its paper may); the 10 subject labels come from the upstream file and folder names, and no mapping of labels to participants was added or inferred.
+
+## What was converted
+- Every EEG/physiological recording in EEGLAB format found in the upstream record, one BIDS recording per upstream file. Subject (and, where present, session and run) labels come from the upstream file and folder names; the task label is explained below.
+- The file names carry no task name; the task label `p300speller` was taken from the upstream record text (the upstream record title in condensed form; no file or folder name carries a task name).
+
+- The source recordings were EEGLAB `.set` files (39 converted). NEMAR does not distribute MATLAB containers, so each was rewritten as BrainVision (`.vhdr/.vmrk/.eeg`, IEEE float32) with MNE-Python and pybv. Sample values agree with the source to float32 precision (largest relative difference 6.0e-08) and the 85470 event markers inside the recorded samples were preserved.
+
+## What was left out
+Everything that is not a raw recording is not part of this deposit. See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
+
+## Conversion
+
+Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering the underlying signal values. Sidecar sampling frequency: 500.0 Hz.
+
+## Licence and ethics status (2026-12-05)
+
+- Licence recorded for this deposit: CC0-1.0 (matching the open licence stated by the source record).
+- No ethics statement was found in the source record or its publication, so `EthicsApprovals` is not set for this dataset.
+
+## At a glance
+
+- 10 participant(s); 4 session(s); 39 EEG recording(s); task(s): p300speller; device (sidecar): Brain Products; sampling 500.0 Hz (conversion is signal-identical; details in Conversion above).

@@ -1,0 +1,20 @@
+{
+  "Name": "EEG data for P300 speller",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC0-1.0",
+  "Authors": [
+    "Kabbara, Aya"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.30084",
+      "URL": "https://zenodo.org/records/30084"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://zenodo.org/records/30084"
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
