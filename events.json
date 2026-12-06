@@ -8,7 +8,7 @@
     "Units": "s"
   },
   "trial_type": {
-    "Description": "Marker string from upstream EEGLAB .set file prefixed with 'Comment/' by pybv during BrainVision export (11 row/column intensification codes of the 5x6 matrix; exact per-row/column index mapping not specified in the paper)",
+    "Description": "Marker string from upstream EEGLAB .set file prefixed with 'Comment/' by pybv during BrainVision export (12 marker codes 0..11 across 85,470 events; exact per-code assignment not tabulated in the paper)",
     "Levels": {
       "Comment/0": "not documented upstream",
       "Comment/1": "not documented upstream",

@@ -1,6 +1,6 @@
 # Upstream source manifest (`10.5281/zenodo.30084`)
 
-Source deposit: Aya Kabbara, "Eeg Data For P300 Speller", Zenodo, https://doi.org/10.5281/zenodo.30084 (`CC0-1.0`).
+Source deposit: Aya Kabbara, "EEG data for P300 speller", Zenodo, https://doi.org/10.5281/zenodo.30084 (`CC0-1.0`).
 
 - Converted: all `39` EEGLAB `.set` session files (`Subject01`..`Subject10`; `4` sessions each except `Subject09` which has `3` sessions `ses-01..ses-03` upstream) into IEEE float32 BrainVision under `task-p300speller`.
 - Omitted: `Description.txt` (`1,232 B`).

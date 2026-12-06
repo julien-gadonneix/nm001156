@@ -5,14 +5,14 @@
 Raw continuous 19-channel scalp EEG recordings (`DatasetType: "raw"`, `500.0 Hz`, `0.1–80.0 Hz` acquisition bandpass, converted from EEGLAB `.set` to IEEE float32 BrainVision `.vhdr/.vmrk/.eeg`) from 10 healthy right-handed adults (`sub-01`..`sub-10`, `39` session recordings across `ses-01`..`ses-04`, `task-p300speller`) operating a `5x6` Arabic-letter visual P300 speller at Mazloum Hospital, Tripoli, Lebanon:
 
 - Upstream Zenodo release: Aya Kabbara, https://doi.org/10.5281/zenodo.30084 (`CC0-1.0`)
-- Companion article: Aya Kabbara, Mahmoud Hassan, Mohamad Khalil, Ahmad Shahin, and Wassim El-Falou (2016), *PLOS ONE* 11(1):e0146282, https://doi.org/10.1371/journal.pone.0146282
+- Companion article: Aya Kabbara, Mohamad Khalil, Wassim El-Falou, Hassan Eid, and Mahmoud Hassan (2016), *PLOS ONE* 11(1):e0146282, https://doi.org/10.1371/journal.pone.0146282
 
 Total duration across all 39 recordings is `6.93 hours` measured directly from the BrainVision headers.
 
 ## Task label key and session layout
 
 - `task-p300speller`: `5x6` Arabic-alphabet visual P300 speller (`11` row/column intensifications repeated `15` times per character; `150 ms` flash, `250 ms` ISI). Sessions `ses-01` and `ses-02` presented separated Arabic characters, while `ses-03` and `ses-04` spelled complete Arabic words (`Subject09` has `ses-01..ses-03` only in Zenodo `30084`).
-- During `pybv` BrainVision export, upstream `.set` markers (`1`..`11` intensification codes, `85,470` total events) received a `'Comment/'` prefix; because exact row-vs-column code assignments are not tabulated in the paper, levels are marked `'not documented upstream'` in root `events.json`.
+- `37` of the `39` session recordings contain embedded event markers (`sub-01_ses-04` and `sub-07_ses-03` have `0` events in the upstream `.set` files and therefore no `*_events.tsv`). During `pybv` BrainVision export, the `12` distinct upstream marker codes (`0`..`11`, `85,470` total events across `37` files) received a `'Comment/'` prefix (`Comment/0`..`Comment/11`); because exact per-code stimulus/row/column assignments are not tabulated in the paper, all `12` levels are marked `'not documented upstream'` in root `events.json`.
 
 ## Participant count and omitted files (`sourcedata/README`)
 
