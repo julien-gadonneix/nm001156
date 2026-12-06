@@ -1,0 +1,33 @@
+{
+  "onset": {
+    "Description": "Flash/event onset relative to start of session recording",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Event duration",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Marker string from upstream EEGLAB .set file prefixed with 'Comment/' by pybv during BrainVision export (11 row/column intensification codes of the 5x6 matrix; exact per-row/column index mapping not specified in the paper)",
+    "Levels": {
+      "Comment/0": "not documented upstream",
+      "Comment/1": "not documented upstream",
+      "Comment/10": "not documented upstream",
+      "Comment/11": "not documented upstream",
+      "Comment/2": "not documented upstream",
+      "Comment/3": "not documented upstream",
+      "Comment/4": "not documented upstream",
+      "Comment/5": "not documented upstream",
+      "Comment/6": "not documented upstream",
+      "Comment/7": "not documented upstream",
+      "Comment/8": "not documented upstream",
+      "Comment/9": "not documented upstream"
+    }
+  },
+  "value": {
+    "Description": "Sequential integer event ID assigned during BIDS conversion"
+  },
+  "sample": {
+    "Description": "Zero-based sample index at 500.0 Hz"
+  }
+}

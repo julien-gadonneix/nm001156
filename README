@@ -1,39 +1,32 @@
 # EEG data for P300 speller
 
-## What this dataset is
+## Dataset overview
 
-BIDS (raw) EEG dataset: EEG data for P300 speller. This deposit contains 10 participant(s); 4 session label(s); 39 EEG recording(s); task(s): p300speller. Source record: https://zenodo.org/records/30084.
-These EEG signals were recorded during a P300 speller paradigm. Number of subjects: 10 Number of channels: 19 Number of sessions/subject:4 ------------------------------------------------------------------------------------------------------------------ Each session has duration of 10 minutes, and is consisted of 14 runs (14 characters). After each run, there was a pause of 3s, and during this time the matrix was blank. • The first session consisted of a series of separated characters, ordered in the following sequence: ض – س – ق – ل – ع – ن – ح – م – أ – ت – و – ر – ب – ه) ) • The second session also consisted of a series of separated characters, ordered in the following sequence: ذ – خ – ص – ي – د – ث – ف – غ – ج – ظ – ك – ش – ز – ط ) ) • The third session consisted of short words: طب - قف - عن - يد - كتب – لغة ) ) • The fourth session consisted of one long word: فأستسقيناكموها ) ) ------------------------------------------------------------------------------------------------------------------- EEG signals were performed at MAZLOUM hospital, Tripoli, Lebanon.
+Raw continuous 19-channel scalp EEG recordings (`DatasetType: "raw"`, `500.0 Hz`, `0.1–80.0 Hz` acquisition bandpass, converted from EEGLAB `.set` to IEEE float32 BrainVision `.vhdr/.vmrk/.eeg`) from 10 healthy right-handed adults (`sub-01`..`sub-10`, `39` session recordings across `ses-01`..`ses-04`, `task-p300speller`) operating a `5x6` Arabic-letter visual P300 speller at Mazloum Hospital, Tripoli, Lebanon:
 
-This BIDS dataset contains 39 recordings (39 EEGLAB) from 10 subject labels, 6.9 h of data in total (measured from the file headers).
+- Upstream Zenodo release: Aya Kabbara, https://doi.org/10.5281/zenodo.30084 (`CC0-1.0`)
+- Companion article: Aya Kabbara, Mahmoud Hassan, Mohamad Khalil, Ahmad Shahin, and Wassim El-Falou (2016), *PLOS ONE* 11(1):e0146282, https://doi.org/10.1371/journal.pone.0146282
 
+Total duration across all 39 recordings is `6.93 hours` measured directly from the BrainVision headers.
 
-## Citation and contact
+## Task label key and session layout
 
-Kabbara, Aya. "EEG data for P300 speller". https://zenodo.org/records/30084. This deposit is a signal-identical BIDS conversion of that release.
+- `task-p300speller`: `5x6` Arabic-alphabet visual P300 speller (`11` row/column intensifications repeated `15` times per character; `150 ms` flash, `250 ms` ISI). Sessions `ses-01` and `ses-02` presented separated Arabic characters, while `ses-03` and `ses-04` spelled complete Arabic words (`Subject09` has `ses-01..ses-03` only in Zenodo `30084`).
+- During `pybv` BrainVision export, upstream `.set` markers (`1`..`11` intensification codes, `85,470` total events) received a `'Comment/'` prefix; because exact row-vs-column code assignments are not tabulated in the paper, levels are marked `'not documented upstream'` in root `events.json`.
 
-## Source
-Upstream record: EEG data for P300 speller, https://doi.org/10.5281/zenodo.30084 (CC0-1.0), retrieved 2026-12-05.
-Participant count: the upstream record's description states no participant count (its other files or its paper may); the 10 subject labels come from the upstream file and folder names, and no mapping of labels to participants was added or inferred.
+## Participant count and omitted files (`sourcedata/README`)
 
-## What was converted
-- Every EEG/physiological recording in EEGLAB format found in the upstream record, one BIDS recording per upstream file. Subject (and, where present, session and run) labels come from the upstream file and folder names; the task label is explained below.
-- The file names carry no task name; the task label `p300speller` was taken from the upstream record text (the upstream record title in condensed form; no file or folder name carries a task name).
+Participant count: All 10 right-handed adult participants (5 males, 5 females, ages 20-30 years) in Kabbara et al. (2016) and Zenodo 30084 are present as sub-01..sub-10 (39 session recordings total; Subject09 session 4 is absent in Zenodo 30084). Companion summary `Description.txt` (`1.2 KB`) is omitted from the BIDS tree.
 
-- The source recordings were EEGLAB `.set` files (39 converted). NEMAR does not distribute MATLAB containers, so each was rewritten as BrainVision (`.vhdr/.vmrk/.eeg`, IEEE float32) with MNE-Python and pybv. Sample values agree with the source to float32 precision (largest relative difference 6.0e-08) and the 85470 event markers inside the recorded samples were preserved.
+## Acquisition
 
-## What was left out
-Everything that is not a raw recording is not part of this deposit. See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
+EEG was recorded on a 19-channel `NicoletOne` Neurodiagnostic system (`Natus / Nicolet`, international 10-20 montage, forehead ground, impedance `<5 kΩ`, `500.0 Hz`, `50 Hz` mains, `0.1–80.0 Hz` hardware bandpass).
 
-## Conversion
+## Quality-control derivatives
 
-Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering the underlying signal values. Sidecar sampling frequency: 500.0 Hz.
+- `derivatives/neuralreport/` contains the 4-file automated BIDS quality-control report (`summary.json`, `report.html`, `dataset_description.json`, and `README.md`) generated during NEMAR curation; it is not upstream data.
 
-## Licence and ethics status (2026-12-05)
+## Licence and ethics approvals
 
-- Licence recorded for this deposit: CC0-1.0 (matching the open licence stated by the source record).
-- No ethics statement was found in the source record or its publication, so `EthicsApprovals` is not set for this dataset.
-
-## At a glance
-
-- 10 participant(s); 4 session(s); 39 EEG recording(s); task(s): p300speller; device (sidecar): Brain Products; sampling 500.0 Hz (conversion is signal-identical; details in Conversion above).
+- Licence: `CC0-1.0` (matching Zenodo `10.5281/zenodo.30084`).
+- Ethics approval (from Kabbara et al., 2016, https://doi.org/10.1371/journal.pone.0146282, recorded verbatim in `dataset_description.json` `EthicsApprovals`): "This study was approved by the Local Ethics Committee at Mazloum Hospital, Lebanon. Subjects provided written informed consent before their participation."

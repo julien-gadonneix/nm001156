@@ -4,17 +4,21 @@
   "DatasetType": "raw",
   "License": "CC0-1.0",
   "Authors": [
-    "Kabbara, Aya"
+    "Aya Kabbara"
   ],
   "SourceDatasets": [
     {
       "DOI": "10.5281/zenodo.30084",
-      "URL": "https://zenodo.org/records/30084"
+      "URL": "https://doi.org/10.5281/zenodo.30084"
     }
   ],
   "ReferencesAndLinks": [
-    "https://zenodo.org/records/30084"
+    "https://doi.org/10.1371/journal.pone.0146282",
+    "https://doi.org/10.5281/zenodo.30084"
   ],
-  "Version": "1.0.2",
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "Version": "1.0.3",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+  "EthicsApprovals": [
+    "This study was approved by the Local Ethics Committee at Mazloum Hospital, Lebanon. Subjects provided written informed consent before their participation."
+  ]
 }
