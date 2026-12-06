@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "EEG data for P300 speller",
-  "description": "Raw 19-channel scalp EEG recordings from 10 healthy right-handed adults operating a 5x6 Arabic-letter visual P300 speller. Recordings were collected over up to four sessions per participant: the first two sessions spelled separated characters and the last two spelled complete words. The data were acquired at Mazloum Hospital, Tripoli, Lebanon, and support research on P300-based brain-computer interfaces.",
-  "methods_description": "EEG was recorded with a 19-channel NicoletOne system (10-20 montage, forehead ground, impedance below 5 kΩ, 500 Hz sampling, 0.1-80 Hz hardware bandpass). The visual speller used a 5x6 Arabic-alphabet matrix with 11 row/column intensifications repeated 15 times per character, a 150 ms flash and a 250 ms inter-stimulus interval. Original EEGLAB .set files were converted to BrainVision format.",
+  "description": "Raw continuous 19-channel scalp EEG recordings from 10 healthy right-handed adults operating a 5x6 Arabic-letter visual P300 speller. The data comprise 39 session recordings over up to four sessions per participant, covering both isolated characters and complete words. The dataset supports research on P300-based brain-computer interfaces and functional brain connectivity features for speller classification.",
+  "methods_description": "EEG was recorded with a 19-channel NicoletOne system using the international 10-20 montage, a forehead ground, impedance below 5 kOhm, a 500 Hz sampling rate and a 0.1-80 Hz hardware bandpass. The paradigm was a 5x6 Arabic-alphabet P300 speller with 11 row/column intensifications repeated 15 times per character, a 150 ms flash and a 250 ms inter-stimulus interval. Recordings were made at Mazloum Hospital, Tripoli, Lebanon, and converted from EEGLAB .set files to BrainVision format.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -27,7 +27,10 @@
       "term": "event-related potentials"
     },
     {
-      "term": "Arabic letters"
+      "term": "Arabic alphabet"
+    },
+    {
+      "term": "functional connectivity"
     }
   ],
   "related_identifiers": [
@@ -70,5 +73,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "7e6d23af655583eea5c002c81f2befc692eaca5e8d202f60b7133c063e9411ad"
+  "source_hash": "22329781effdd2771ddcb0b72860ba15472b60f2142b2326b40ba2e18e37d423"
 }
