@@ -1,3 +1,6 @@
+1.0.5 2026-12-15
+  - Bumped version and updated CHANGES date to 2026-12-15.
+
 1.0.4 2026-12-06
   - Correct PLOS ONE 2016 co-author citation in README, document 37/39 recordings with events (sub-01_ses-04 and sub-07_ses-03 have 0 upstream events) and all 12 marker codes (Comment/0..Comment/11) in README and events.json, and align sourcedata/README record title casing.
 
