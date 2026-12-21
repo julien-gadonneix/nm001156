@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "EEG data for P300 speller",
-  "description": "Raw continuous 19-channel scalp EEG recordings from 10 healthy right-handed adults operating a 5x6 Arabic-letter visual P300 speller. Data comprise 39 session recordings across up to four sessions per subject, in which participants spelled separated characters and complete Arabic words. The recordings were collected at Mazloum Hospital, Tripoli, Lebanon, to support P300 speller research, including functional brain connectivity features.",
-  "methods_description": "EEG was recorded with a 19-channel NicoletOne system (10-20 montage, forehead ground, impedance <5 kΩ, 500 Hz sampling, 0.1-80 Hz hardware bandpass). The speller used a 5x6 Arabic-alphabet matrix with 11 row/column intensifications repeated 15 times per character, 150 ms flash and 250 ms ISI. Original EEGLAB .set files were converted to BrainVision format.",
+  "description": "Raw continuous 19-channel scalp EEG recorded from 10 healthy right-handed adults operating a 5x6 Arabic-letter visual P300 speller. The data comprise 39 sessions across up to four sessions per subject. Early sessions used separated characters and later sessions used complete Arabic words. Recordings were made at Mazloum Hospital, Tripoli, Lebanon and are provided in BIDS format with BrainVision files.",
+  "methods_description": "EEG was recorded with a 19-channel NicoletOne system using the international 10-20 montage, a forehead ground, impedance below 5 kOhm, a 500 Hz sampling rate and a 0.1-80 Hz hardware bandpass. The speller used 11 row/column intensifications repeated 15 times per character, with a 150 ms flash and 250 ms ISI.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -27,24 +27,6 @@
     },
     {
       "term": "Arabic letters"
-    },
-    {
-      "term": "functional connectivity"
-    },
-    {
-      "term": "healthy participants"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "Event-Related Potentials, P300",
-      "subject_scheme": "MeSH"
     }
   ],
   "related_identifiers": [
@@ -87,5 +69,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "572316e6aaaa73e571431617fc9609dbcfba22f330f5f87727a813390fd083ff"
+  "source_hash": "ec41b10afda2b77141163064a93a66f14c107e93751471bff367c1c91bb309a6"
 }
