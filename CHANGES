@@ -1,20 +1,25 @@
-1.0.6 2026-12-16
-  - Add verbatim CC0-1.0 LICENSE file.
+1.0.7	2026-12-21
+  - Replaced abridged CC0 excerpt with full official CC0-1.0 legal code in LICENSE.
+  - Standardized numeric event value codes 1-to-1 (`1`..`12` for `Comment/0`..`Comment/11`) across all 37 `*_events.tsv` files and added `value.Levels` in `events.json`.
+  - Pinned `SourceDatasets[0].Version` to `"1"` for Zenodo `10.5281/zenodo.30084`, aligned `.nemar/metadata.json` `authors` to `["Aya Kabbara"]`, added `Directory layout` and channel count details (`19` EEG channels at `500.0 Hz`, `6.9289 h`) to `README`, normalized tab-delimited `CHANGES` headers, and bumped `Version` to `1.0.7`.
 
-1.0.5 2026-12-15
+1.0.6	2026-12-16
+  - Added CC0-1.0 LICENSE file (replaced with full official CC0-1.0 legal code in 1.0.7).
+
+1.0.5	2026-12-15
   - Bumped version and updated CHANGES date to 2026-12-15.
 
-1.0.4 2026-12-06
+1.0.4	2026-12-06
   - Correct PLOS ONE 2016 co-author citation in README, document 37/39 recordings with events (sub-01_ses-04 and sub-07_ses-03 have 0 upstream events) and all 12 marker codes (Comment/0..Comment/11) in README and events.json, and align sourcedata/README record title casing.
 
-1.0.3 2026-12-06
+1.0.3	2026-12-06
   - Align Authors to Zenodo DataCite creator ['Aya Kabbara'], populate NicoletOne 0.1-80 Hz HardwareFilters and channel cutoffs, replace per-recording *_events.json with truthful root events.json, add sourcedata/README, verbatim Mazloum Hospital EthicsApprovals, and 4-file derivatives/neuralreport QC.
 
-1.0.2 2026-12-06
+1.0.2	2026-12-06
   - Populate initial per-recording event metadata sidecars (superseded by root events.json).
 
-1.0.1 2026-12-05
+1.0.1	2026-12-05
   - Normalized SourceDatasets DOI and updated initial metadata.
 
-1.0.0 2026-12-05
+1.0.0	2026-12-05
   - Initial BIDS conversion of Zenodo 10.5281/zenodo.30084 with signal samples preserved unchanged.

@@ -25,7 +25,21 @@
     }
   },
   "value": {
-    "Description": "Sequential integer event ID assigned during BIDS conversion"
+    "Description": "Consistent 1-based integer event code (1..12) mapped 1-to-1 to Comment/0..Comment/11 across all 37 *_events.tsv files",
+    "Levels": {
+      "1": "Comment/0",
+      "2": "Comment/1",
+      "3": "Comment/2",
+      "4": "Comment/3",
+      "5": "Comment/4",
+      "6": "Comment/5",
+      "7": "Comment/6",
+      "8": "Comment/7",
+      "9": "Comment/8",
+      "10": "Comment/9",
+      "11": "Comment/10",
+      "12": "Comment/11"
+    }
   },
   "sample": {
     "Description": "Zero-based sample index at 500.0 Hz"
